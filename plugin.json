@@ -1,0 +1,18 @@
+{
+  "name": "agy-prompt-pad",
+  "displayName": "Prompt 记事本",
+  "version": "1.0.0",
+  "author": {
+    "name": "qingpingwan",
+    "url": "https://github.com/qingpingwan"
+  },
+  "homepage": "https://github.com/qingpingwan/agy-prompt-pad",
+  "repository": "https://github.com/qingpingwan/agy-prompt-pad",
+  "description": "简洁舒适的 Antigravity 侧边栏 Prompt 记事本：记录常用 Prompt、按标签分类查看、点击正文一键复制与全文搜索。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Prompt 记事本侧边栏",
+    "帮我把这段常用指令保存到 Prompt 记事本里",
+    "查看 Prompt 记事本中已记录的 Prompt"
+  ]
+}
